@@ -21,7 +21,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
-  return ( hhbhasbjhdb
+  return (
     <html lang="en" className="dark">
       <body className={`font-sans antialiased`}>
         {children}
